@@ -65,9 +65,9 @@ chmod +x dev-run.sh
 ./dev-run.sh
 ```
 
-This will start the server. You can modify any of the .env variables that you need.
+This will start the server. You can modify any of the .env variables that you need. The pnpm command will include the URL of your web client which you will use to access Osse. By default, the ports are correct without any need for changes.
 
-While this method will work, we strongly suggest you use the [Docker method of installation](https://github.com/aMytho/osse/wiki/Installation-(Docker-Podman)) because it is much easier and requires less configuration.
+The default username is `osse` and the password is `cassidor`.
 
 ### Configuration
 
@@ -82,3 +82,7 @@ You need to tell Osse where your music library is. You can provide a comma separ
 **You must provide an absolute path for each directory**. Osse will scan subdirectories recursively. If you store your music in a top level music folder, simply point Osse to it and it will scan all of the files.
 
 Click on the settings page on the web frontend. Press the scan button. This will scan your files. When the scan is complete a message will appear verifying that you can leave the page. Your files should be accessible now, happy listening!
+
+### Alternative Installation
+
+While this method will work, we strongly suggest you use the [Docker method of installation](https://github.com/aMytho/osse/wiki/Installation-(Docker-Podman)) because it is much easier and requires less configuration.
