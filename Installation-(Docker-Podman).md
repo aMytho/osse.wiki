@@ -8,7 +8,15 @@ You need to install either Docker or Podman, but not both. These are both tools 
 
 [Install Podman](https://podman.io/) - Install Podman with the Desktop GUI.
 
-Once one of these tools has been installed, restart your system.
+You also need to install either Docker Compose or Podman Compose. These are usually a separate package. For example, to install Podman Compose on Linux:
+
+```
+sudo apt install podman-compose
+```
+
+If you installed the desktop client of Podman, you can install it from within the app. 
+
+Once one of these tools (Docker or Podman) has been installed, restart your system.
 
 ### Adding the Docker Registry (Podman Only)
 
