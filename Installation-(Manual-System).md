@@ -86,3 +86,11 @@ Click on the settings page on the web frontend. Press the scan button. This will
 ### Alternative Installation
 
 While this method will work, we strongly suggest you use the [Docker method of installation](https://github.com/aMytho/osse/wiki/Installation-(Docker-Podman)) because it is much easier and requires less configuration.
+
+### Developers Only
+
+Run this in the osse server project. This will generate intellisense files for your IDE.
+```sh
+@php artisan ide-helper:generate
+@php artisan ide-helper:meta
+```
