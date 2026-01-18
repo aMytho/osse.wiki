@@ -1,4 +1,4 @@
-A manual install is more difficult than a Docker/podman install, but it works well for users with extremely limited systems.
+A manual install works well for users with extremely limited systems and is the recommended method of installation. Docker/Podman is supported, but it has some overhead. I've found the native version to be more efficient.
 
 ## Installation of Dependencies
 
