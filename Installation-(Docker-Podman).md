@@ -34,6 +34,10 @@ git clone https://github.com/amytho/osse
 
 Next, copy the `.env.example` file to `.env` (.env will be a new file that is a copy of .env.example).
 
+```
+cp .env.example .env
+```
+
 ## Osse Env
 
 Most users will need to customize the .env file. Open it with your favorite text editor.
@@ -56,8 +60,7 @@ Ports can be any number you wish, provided they do not interfere with any runnin
 
 ```sh
 chmod +x osse.sh
-./osse.sh build
-./osse.sh run
+./osse.sh build_env
 ```
 
 If you make any changes to the .env, please run ./osse.sh build_env (or ./osse.sh build for full rebuild) and rebuild the docker container with `docker compose up --build`
@@ -67,8 +70,8 @@ If you make any changes to the .env, please run ./osse.sh build_env (or ./osse.s
 Next, run the project with Docker or Podman.
 
 ```
-docker compose up
-podman compose up
+docker compose up --build
+podman compose up --build
 ```
 
 Open the web frontend and login. https://osse.localhost:8443
