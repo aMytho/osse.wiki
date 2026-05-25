@@ -41,7 +41,7 @@ Copy the `.env.example` to a new file called `.env`
 
 You can optionally adjust the domain name and port of the application. The .env file contains instructions if you want to make changes.
 
-> If you use a localhost domain (such as the default osse.localhost), you will need to modify the DNS settings of your clients that are not on the same machine. This is because a localhost domain only supports local (same machine) access. You can simply modify the hosts file on each client to point osse.localhost to the IP of your server.
+> If you use a localhost domain (such as the default osse.localhost), you will need to modify the DNS settings of your clients that are not on the same machine. This is because a localhost domain only supports local (same machine) access. You can simply modify the hosts file on each client to point osse.localhost to the IP of your server. This is accomplished by adding `192.168.1.2 osse.localhost` to `/etc/hosts`, replacing `192.168.1.2` with your local IP address.
 
 The domain name can easily be changed later, so for setup we recommend that you use the default.
 
